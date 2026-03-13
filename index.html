@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panaderia Comala</title>
+
+<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  Encuentra tu sucursal más cercana aquí
+</div>
+
+<!-- HEADER -->
+<header class="header">
+
+  <!-- LOGO ANIMADO PROFESIONAL -->
+ <div class="logo">
+    <span class="logo-text">Panadería</span>
+    <span class="logo-sub">Comala</span>
+    <span class="logo-line"></span>
+</div>
+
+<button class="menu-toggle">
+  <i class="fa fa-bars"></i>
+</button>
+
+  <!-- BUSCADOR -->
+  <div class="search-box">
+    <i class="fa fa-search"></i>
+    <input type="text" placeholder="Buscar pastel, pay, galletas...">
+  </div>
+
+  <!-- LADO DERECHO -->
+  <div class="header-right">
+      <div class="header-actions">
+        <button class="account-btn">
+          <i class="fa fa-user"></i> Mi cuenta
+        </button>
+
+        <button class="cart-btn">
+          <i class="fa fa-shopping-cart"></i>
+          <span class="cart-counter"></span>
+        </button>
+      </div>
+
+      <!-- MI TIENDITA -->
+      <div class="store-box">
+        <i class="fa fa-store"></i>
+        <div>
+          <strong>Mi tiendita</strong>
+          <p>Cierra a las 5pm</p>
+        </div>
+      </div>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <ul class="menu menu-categorias" id="menuCategorias">
+
+    <!-- PASTELES -->
+   <li class="menu-item has-dropdown">
+  <a href="pasteles.html" class="menu-link">
+    <i class="fa-solid fa-cheese icon-pasteles "></i>
+    Pasteles
+  </a>
+</li>
+
+    <!-- GALLETAS -->
+   <li class="menu-item has-dropdown">
+  <a href="galletas.html" class="menu-link">
+    <i class="fa-solid fa-cookie-bite icon-galletas"></i>
+    Galletas
+  </a>
+    </li>
+
+    <!-- PICONES -->
+ <li class="menu-item has-dropdown">
+  <a href="picones.html" class="menu-link">
+    <i class="fa-solid fa-wheat-awn icon-picones"></i>
+    Picones
+  </a>
+
+    <!-- Pan ducle -->
+ <li class="menu-item has-dropdown">
+   <a href="pandulce.html" class="menu-link">
+   <i class="fa-solid fa-bread-slice icon-pandulce"></i>
+    Pan dulce
+  </a>
+</li>
+
+     <!-- PANQUE -->
+ <li class="menu-item has-dropdown">
+   <a href="panque.html" class="menu-link">
+    <i class="fa-solid fa-cheese icon-panque"></i>
+    Panque
+  </a>
+</li>
+
+ <!-- Empanadas -->
+<li class="menu-item has-dropdown">
+
+  <a href="empanadas.html" class="menu-link">
+    <i class="fa-solid fa-hand-holding-heart icon-empanadas"></i>
+    Empanadas
+  </a>
+
+</li>
+
+<!-- Roscas -->
+<li class="menu-item has-dropdown">
+
+  <a href="roscas.html" class="menu-link">
+    <i class="fa-solid fa-circle-notch icon-roscas"></i>
+    Roscas
+  </a>
+</li>
+
+
+<!-- SIN AZUCAR -->
+<li class="menu-item has-dropdown">
+
+  <a href="sinAzucar.html" class="menu-link">
+    <i class="fa-solid fa-leaf icon-pasteles"></i>
+    Sin Azúcar
+  </a>
+</li>
+
+<!-- SUCURSALES -->
+<li class="menu-item has-dropdown">
+
+  <a href="sucursales.html" class="menu-link">
+    <i class="fa-solid fa-location-dot icon-sucursales"></i>
+    Sucursales
+  </a>
+
+  <div class="dropdown">
+    <a href="#"><i class="fa-solid fa-store icon-store"></i> Jardin de comala</a>
+    <a href="#"><i class="fa-solid fa-store icon-store"></i> Crucero a Nogueras</a>
+    <a href="#"><i class="fa-solid fa-store icon-store"></i> Linda Vista</a>
+    <a href="#"><i class="fa-solid fa-store icon-store"></i> Torito de la Villa</a>
+    <a href="#"><i class="fa-solid fa-store icon-store"></i> Central de los rojos</a>
+    <a href="#"><i class="fa-solid fa-clock icon-horarios"></i> Horarios</a>
+  </div>
+
+</li>
+</nav>
+
+<!-- HERO PRINCIPAL -->
+<section class="hero">
+
+  <!-- SLIDE 1 -->
+  <div class="slide active" style="background-image:url('ASSETS/IMAGENES/Sobre\ nosotros.png');">
+    <div class="hero-content">
+      <span class="hero-tag">Del horno a tu mesa</span>
+      <h1>Pasteles que <br> Endulzan Momentos</h1>
+      <p>Descubre nuestras creaciones artesanales hechas con amor.</p>
+      <button class="hero-btn">Ver Pasteles</button>
+    </div>
+  </div>
+
+  <!-- SLIDE 2 -->
+  <div class="slide active" style="background-image:url('ASSETS/IMAGENES/Cono\ fondo.jpg');">
+    <div class="hero-content">
+      <span class="hero-tag">Especiales para ti</span>
+      <h1>Diseños Únicos <br> para Cada Evento</h1>
+      <p>Personalizamos tu pastel para que sea inolvidable.</p>
+      <button class="hero-btn">Ordenar Ahora</button>
+    </div>
+  </div>
+
+  <!-- DOTS -->
+  <div class="hero-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+  </div>
+
+  <!-- FLECHAS -->
+  <button class="hero-arrow left">&#10094;</button>
+  <button class="hero-arrow right">&#10095;</button>
+
+</section>
+
+  <!-- Indicadores -->
+  <div class="hero-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+  </div>
+
+</section>
+<!-- CATEGORÍAS DESTACADAS -->
+<section class="categorias">
+
+  <div class="categoria-header">
+    <span>Nuestras Categorías</span>
+    <h2>Explora lo Mejor de Nuestra Panadería</h2>
+  </div>
+
+  <div class="categorias-grid">
+    
+<a href="pasteles.html" class="categoria-card">
+  <div class="categoria-img">
+    <img src="ASSETS/IMAGENES/Chocoflan.png" alt="pastel">
+  </div>
+  <h3>Pastel</h3>
+  <p>Diseños personalizados y sabores únicos.</p>
+</a>
+
+<a href="galletas.html" class="categoria-card">
+  <div class="categoria-img">
+    <img src="ASSETS/IMAGENES/Galleta integral.png" alt="galleta">
+  </div>
+  <h3>Galleta</h3>
+  <p>Diseños personalizados y sabores únicos.</p>
+</a>
+
+<a href="picones.html" class="categoria-card">
+  <div class="categoria-img">
+    <img src="ASSETS/IMAGENES/Picon grande.png" alt="picon">
+  </div>
+  <h3>Picon</h3>
+  <p>Perfectas para cualquier ocasión.</p>
+</a>
+
+<a href="pandulce.html" class="categoria-card">
+  <div class="categoria-img">
+    <img src="ASSETS/IMAGENES/Pan dulce.png" alt="pan dulce">
+  </div>
+  <h3>Pan dulce</h3>
+  <p>Frescas, coloridas y deliciosas.</p>
+</a>
+    
+<a href="panque.html" class="categoria-card">
+  <div class="categoria-img">
+    <img src="ASSETS/IMAGENES/Panque rec.png" alt="panque">
+  </div>
+  <h3>Panque</h3>
+  <p>Frescas, coloridas y deliciosas.</p>
+</a>
+
+<a href="empanadas.html" class="categoria-card">
+  <div class="categoria-img">
+    <img src="ASSETS/IMAGENES/Empanada.png" alt="empanda">
+  </div>
+  <h3>Empanada</h3>
+  <p>Frescas, coloridas y deliciosas.</p>
+</a>
+
+    
+<a href="roscas.html" class="categoria-card">
+  <div class="categoria-img">
+    <img src="ASSETS/IMAGENES/Panque rosca 1.png" alt="rosca">
+  </div>
+  <h3>Rosca</h3>
+  <p>Frescas, coloridas y deliciosas.</p>
+</a>
+
+<a href="sinAzucar.html" class="categoria-card">
+  <div class="categoria-img">
+    <img src="ASSETS/IMAGENES/Pan dulce.png" alt="sin azúcar">
+  </div>
+  <h3>Sin Azúcar</h3>
+  <p>Opciones saludables sin perder sabor.</p>
+</a>
+
+  </div>
+</section>
+
+<!-- PRODUCTOS DESTACADOS -->
+<section class="productos">
+
+  <div class="productos-header">
+    <span>Lo Más Vendido</span>
+    <h2>Nuestros Productos Destacados</h2>
+  </div>
+
+  <div class="productos-grid">
+
+    <div class="producto-card reveal">
+      <div class="producto-img">
+        <img src="ASSETS/IMAGENES/Galleta integral ch.png" alt="Galletas">
+      </div>
+
+      <div class="producto-info">
+        <h3>Galletas</h3>
+        <p class="precio">$420 MXN</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="producto-card reveal">
+      <div class="producto-img">
+        <img src="ASSETS/IMAGENES/picon 2.png" alt="Picon">
+      </div>
+
+      <div class="producto-info">
+        <h3>Picon</h3>
+        <p class="precio">$280 MXN</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="producto-card reveal">
+      <div class="producto-img">
+        <img src="ASSETS/IMAGENES/Empanada.png" alt="Empanadas">
+      </div>
+
+      <div class="producto-info">
+        <h3>Empanadas</h3>
+        <p class="precio">$190 MXN</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SECCIÓN NOSOTROS -->
+<section class="nosotros">
+
+  <div class="nosotros-container">
+
+    <div class="nosotros-img reveal">
+      <img src="ASSETS/IMAGENES/Sobre nosotros.png" alt="Panadería artesanal">
+    </div>
+
+    <div class="nosotros-content reveal">
+      <span>Sobre Nosotros</span>
+      <h2>Tradición, Sabor y Pasión por la Repostería</h2>
+      <p>
+        En Panadería Comala elaboramos cada pastel y postre con ingredientes
+        seleccionados y recetas tradicionales que han pasado de generación en generación.
+        Nuestro compromiso es endulzar cada momento especial de tu vida.
+      </p>
+
+      <p>
+        Cada creación es preparada con dedicación, amor y el auténtico sabor
+        artesanal que nos distingue.
+      </p>
+
+      <button class="btn-nosotros">Conoce Más</button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonios">
+
+  <div class="testimonios-header">
+    <span>Opiniones</span>
+    <h2>Lo Que Dicen Nuestros Clientes</h2>
+  </div>
+
+  <div class="testimonios-slider">
+
+    <div class="testimonio active">
+      <p>"El mejor pastel que he probado en mi vida. Súper fresco y delicioso."</p>
+      <div class="estrellas">★★★★★</div>
+      <h4>- María González</h4>
+    </div>
+
+    <div class="testimonio">
+      <p>"Excelente atención y diseños hermosos. Mi evento fue un éxito."</p>
+      <div class="estrellas">★★★★★</div>
+      <h4>- Carlos Ramírez</h4>
+    </div>
+
+    <div class="testimonio">
+      <p>"Los pays son increíbles. Definitivamente volveré a comprar."</p>
+      <div class="estrellas">★★★★★</div>
+      <h4>- Ana López</h4>
+    </div>
+
+  </div>
+
+  <div class="testimonio-dots">
+    <span class="t-dot active"></span>
+    <span class="t-dot"></span>
+    <span class="t-dot"></span>
+  </div>
+
+</section>  
+
+<!-- GALERÍA -->
+<section class="galeria">
+
+  <div class="galeria-header">
+    <span>Momentos Dulces</span>
+    <h2>Nuestras Creaciones</h2>
+  </div>
+
+  <div class="galeria-grid">
+
+    <div class="galeria-item reveal">
+      <img src="ASSETS/IMAGENES/Chocoflan fondo 1.png" alt="">
+      <div class="galeria-overlay">
+        <span>Pastel Chocolate</span>
+      </div>
+    </div>
+
+    <div class="galeria-item reveal">
+      <img src="ASSETS/IMAGENES/Cono fondo.jpg" alt="">
+      <div class="galeria-overlay">
+        <span>Pay Especial</span>
+      </div>
+    </div>
+
+    <div class="galeria-item reveal">
+      <img src="ASSETS/IMAGENES/Galleta fondo.png" alt="">
+      <div class="galeria-overlay">
+        <span>Galletas Artesanales</span>
+      </div>
+    </div>
+
+    <div class="galeria-item reveal">
+      <img src="ASSETS/IMAGENES/Picon fondo.png"  alt="">
+      <div class="galeria-overlay">
+        <span>Gelatina Premium</span>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SUCURSALES -->
+<section class="sucursales-section">
+
+  <div class="sucursales-header">
+    <span>Visítanos</span>
+    <h2>Nuestras Sucursales</h2>
+  </div>
+
+  <div class="sucursales-container">
+
+    <!-- INFO -->
+    <div class="sucursales-info reveal">
+
+      <div class="sucursal-card">
+        <h3>📍 Comala Centro</h3>
+        <p>Calle Hidalgo #123, Comala, Colima</p>
+        <p>🕒 Lunes a Domingo 8:00 AM - 9:00 PM</p>
+        <p>📞 (312) 123 4567</p>
+      </div>
+
+      <div class="sucursal-card">
+        <h3>📍 Villa de Álvarez</h3>
+        <p>Av. Benito Juárez #456</p>
+        <p>🕒 Lunes a Domingo 9:00 AM - 8:00 PM</p>
+        <p>📞 (312) 987 6543</p>
+      </div>
+      <div class="sucursal-card">
+  <h3>📍 Colima Centro</h3>
+  <p>Av. Madero #789, Colima, Col.</p>
+  <p>🕒 Lunes a Domingo 8:00 AM - 10:00 PM</p>
+  <p>📞 (312) 555 8899</p>
+</div>
+
+    </div>
+
+    <!-- MAPA -->
+    <div class="sucursales-mapa reveal">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.091317054003!2d-103.76127818462868!3d19.32762488695206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x84255b4d36d3b8fd%3A0x9f9c3c4a76fbb123!2sComala%2C%20Colima!5e0!3m2!1ses!2smx!4v1690000000000!5m2!1ses!2smx"
+        width="100%" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- MARCA -->
+    <div class="footer-col">
+      <h3>Panadería Comala</h3>
+      <p>Endulzando tus momentos especiales con sabor artesanal.</p>
+
+      <h4>SÍGUENOS</h4>
+      <p class="footer-email">comala@panaderiacomala.com.mx</p>
+
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+
+    <!-- SOBRE NOSOTROS -->
+    <div class="footer-col">
+      <h4>SOBRE NOSOTROS</h4>
+      <a href="#">Panaderia Comala</a>
+      <a href="#">Empresa Socialmente Responsable</a>
+      <a href="#">Contacto</a>
+      <a href="#">Bolsa de trabajo</a>
+    </div>
+
+    <!-- IMPORTANTE -->
+    <div class="footer-col">
+      <h4>IMPORTANTE</h4>
+      <a href="#">Facturación</a>
+      <a href="#">Preguntas Frecuentes</a>
+      <a href="#">Términos y condiciones</a>
+      <a href="#">Aviso de privacidad</a>
+    </div>
+
+    <!-- MÉTODOS DE PAGO -->
+    <div class="footer-col">
+      <h4>MÉTODOS DE PAGO</h4>
+
+      <div class="footer-pagos">
+        <i class="fa-brands fa-cc-visa"></i>
+        <i class="fa-brands fa-cc-mastercard"></i>
+        <i class="fa-brands fa-cc-amex"></i>
+        <i class="fa-brands fa-cc-paypal"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- DERECHOS -->
+  <div class="footer-bottom">
+    © 2026 Panadería Comala — Todos los derechos reservados
+  </div>
+
+</footer>
+
+<a href="https://wa.me/523121351039?text=Hola%20quiero%20información%20sobre%20sus%20productos%20de%20Panadería%20Comala%20%F0%9F%8D%B0"
+   class="whatsapp-float"
+   target="_blank">
+
+   <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
